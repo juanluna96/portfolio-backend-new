@@ -19,7 +19,7 @@ class Command(BaseCommand):
             if filename.endswith(('.png', '.jpg', '.jpeg')):
                 name = os.path.splitext(filename)[0]
 
-                _, created = ImageProject.objects.get_or_create(
+                _, created = ImageProject.objects.update_or_create(
                     name=name,
                     defaults={'image': f'images/projects/{filename}'},
                 )
@@ -27,4 +27,4 @@ class Command(BaseCommand):
                 if created:
                     self.stdout.write(self.style.SUCCESS(f'Imagen "{name}" creada.'))
                 else:
-                    self.stdout.write(self.style.WARNING(f'Imagen "{name}" ya existe, omitida.'))
+                    self.stdout.write(self.style.WARNING(f'Imagen "{name}" ya existe, ruta actualizada.'))

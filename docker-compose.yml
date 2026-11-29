@@ -30,6 +30,8 @@ services:
       - ALLOWED_HOSTS_1=${ALLOWED_HOSTS_1}
       - ALLOWED_HOSTS_2=${ALLOWED_HOSTS_2}
       - ALLOWED_BACKEND_HOST=${ALLOWED_BACKEND_HOST}
+      # Local only: .env holds the production origins (used by update_zappa.sh)
+      - CORS_ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
     depends_on:
       - db
     env_file:
