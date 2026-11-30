@@ -4,8 +4,8 @@
     "type": "web_app",
     "url": "https://datasistemasweb.com/",
     "description": {
-        "en": "<p>It is an online platform that offers <strong>educational institutions</strong> a comprehensive set of solutions for managing <strong>academic information</strong>. It focuses on optimizing processes such as <strong>enrollment</strong>, <strong>planning</strong>, <strong>evaluation</strong>, and <strong>student promotion</strong>, fully aligned with the guidelines established in the <strong>Unified Regulatory Decree for the Education Sector No. 1075 of 2015</strong>.</p>",
-        "es": "<p>Es una plataforma en línea que proporciona a las <strong>instituciones educativas</strong> un conjunto integral de soluciones para la gestión de la <strong>información académica</strong>. Está enfocada en optimizar los procesos de <strong>matrícula</strong>, <strong>planeación</strong>, <strong>evaluación</strong> y <strong>promoción de los estudiantes</strong>, cumpliendo plenamente con los lineamientos establecidos en el <strong>Decreto Único Reglamentario del Sector Educación No. 1075 de 2015</strong>.</p>"
+        "en": "<p>A platform that helps <strong>schools</strong> manage enrollment, planning, grading and student promotion in line with Colombia's <strong>Decree 1075 of 2015</strong>. This is where I learned to turn dense regulation into clear business rules, and to build with <strong>React</strong> and <strong>Laravel</strong> a system that institutions trust with their academic records: software that simply cannot get a grade or a student wrong.</p>",
+        "es": "<p>Plataforma para que las <strong>instituciones educativas</strong> gestionen matrícula, planeación, evaluación y promoción de estudiantes según el <strong>Decreto 1075 de 2015</strong>. Aquí aprendí a convertir una normativa extensa en reglas de negocio claras y a construir con <strong>React</strong> y <strong>Laravel</strong> un sistema al que los colegios le confían su información académica: software que no se puede equivocar con una nota ni con un estudiante.</p>"
     },
     "company": "Datasistemas Web",
     "categories": ["React", "PHP", "Laravel", "MySQL"],
@@ -17,8 +17,8 @@
     "type": "web_app",
     "url": "https://www.konecta-group.com/",
     "description": {
-        "en": "<p>I worked on <strong>Jarvis</strong>, a virtual assistant that automates repetitive tasks, allowing the team to focus on <strong>human interactions</strong> and deliver superior service. I also contributed to <strong>Cosmos</strong>, a communication channel by Konecta that improves the distribution of <strong>guidelines</strong> and <strong>protocols</strong> to enhance team efficiency.</p>",
-        "es": "<p>Participé en el desarrollo de <strong>Jarvis</strong>, un asistente virtual que automatiza tareas repetitivas, permitiendo al equipo centrarse en <strong>interacciones humanas</strong> y ofrecer un servicio superior. También trabajé en <strong>Cosmos</strong>, un canal de comunicación de Konecta que mejora la difusión de <strong>normativas</strong> y <strong>guías</strong> para optimizar el trabajo del equipo.</p>"
+        "en": "<p>At Konecta I worked on <strong>Jarvis</strong>, a virtual assistant that automates repetitive tasks, and on <strong>Cosmos</strong>, the internal channel for sharing policies and guides. It was my school for working in <strong>large teams</strong>: understanding how other departments work before writing a line of code, moving between <strong>Angular</strong>, <strong>CodeIgniter</strong> and <strong>Node.js</strong> in the same product, and measuring success by the time we gave back to people so they could focus on customers.</p>",
+        "es": "<p>En Konecta trabajé en <strong>Jarvis</strong>, un asistente virtual que automatiza tareas repetitivas, y en <strong>Cosmos</strong>, el canal interno para difundir normativas y guías. Fue mi escuela de trabajo en <strong>equipos grandes</strong>: entender cómo trabajan otras áreas antes de escribir código, moverme entre <strong>Angular</strong>, <strong>CodeIgniter</strong> y <strong>Node.js</strong> dentro de un mismo producto y medir el éxito por el tiempo que le devolvíamos a las personas para atender mejor a los clientes.</p>"
     },
     "company": "Konecta",
     "categories": ["Angular", "PHP", "CodeIgniter", "MySQL", "MongoDB", "Node.js", "JavaScript"],
@@ -30,8 +30,8 @@
     "type": "web_app",
     "url": "https://www.propiedades.com/",
     "description": {
-        "en": "<p><strong>Propiedades.com</strong> is a modern company with a digital platform free of <strong>advertisements</strong> and extra content, offering added value to the property <strong>buying</strong>, <strong>selling</strong>, or <strong>renting</strong> process. The platform focuses on providing <strong>useful services</strong> that simplify important decision-making when listing or finding properties for sale or rent.</p>",
-        "es": "<p><strong>Propiedades.com</strong> es una empresa moderna con una plataforma digital libre de <strong>publicidad</strong> y contenidos adicionales, que aporta valor al proceso de <strong>compra-venta</strong> o <strong>renta</strong> de propiedades. La plataforma está diseñada con un enfoque en <strong>servicios útiles</strong> que facilitan la toma de decisiones importantes al ofrecer o buscar propiedades en venta o renta.</p>"
+        "en": "<p><strong>Propiedades.com</strong> is an ad-free real estate platform for buying, selling and renting homes. Working on a product already in production taught me to change code carefully, to move comfortably between a <strong>React</strong> / <strong>Next.js</strong> frontend and services in <strong>PHP</strong> and <strong>Python</strong>, and to design every feature for someone who is making one of the biggest decisions of their life.</p>",
+        "es": "<p><strong>Propiedades.com</strong> es una plataforma inmobiliaria sin publicidad para comprar, vender y rentar propiedades. Trabajar en un producto que ya estaba en producción me enseñó a cambiar código con cuidado, a moverme con soltura entre un frontend en <strong>React</strong> / <strong>Next.js</strong> y servicios en <strong>PHP</strong> y <strong>Python</strong>, y a pensar cada funcionalidad para alguien que está tomando una de las decisiones más grandes de su vida.</p>"
     },
     "company": "Habi",
     "categories": ["React", "Next.js", "PHP", "MySQL", "MongoDB", "Python", "JavaScript"],
@@ -43,8 +43,8 @@
     "type": "web_app",
     "url": "https://weatherapp-jdl.netlify.app/",
     "description": {
-        "en": "<p>I developed a <strong>weather application</strong> that provides detailed weather data, including <strong>wind speed</strong>, <strong>humidity</strong>, <strong>atmospheric pressure</strong>, and <strong>visibility</strong>. The app displays temperatures in both <strong>Fahrenheit</strong> and <strong>Celsius</strong> and allows users to search for weather conditions in various <strong>cities</strong> and <strong>locations</strong>.</p>",
-        "es": "<p>Desarrollé una <strong>aplicación de clima</strong> que ofrece datos meteorológicos detallados, como <strong>velocidad del viento</strong>, <strong>humedad</strong>, <strong>presión atmosférica</strong> y <strong>visibilidad</strong>. La aplicación muestra las temperaturas en <strong>Fahrenheit</strong> y <strong>Celsius</strong>, y permite buscar las condiciones meteorológicas en diferentes <strong>ciudades</strong> y <strong>localidades</strong>.</p>"
+        "en": "<p>A weather app with wind, humidity, pressure and visibility, in Celsius and Fahrenheit, searchable by city. A small project where I practised the full cycle end to end: a <strong>Django</strong> backend with <strong>PostgreSQL</strong>, a <strong>React</strong> frontend, and the craft of taking raw external data and presenting it so anyone understands it at a glance.</p>",
+        "es": "<p>Aplicación del clima con viento, humedad, presión y visibilidad, en Celsius y Fahrenheit y con búsqueda por ciudad. Un proyecto pequeño en el que practiqué el ciclo completo de punta a punta: un backend en <strong>Django</strong> con <strong>PostgreSQL</strong>, un frontend en <strong>React</strong> y el oficio de tomar datos externos en bruto y presentarlos para que cualquiera los entienda de un vistazo.</p>"
     },
     "company": "Personal",
     "categories": ["React", "Django", "JavaScript", "PostgreSQL"],
@@ -56,8 +56,8 @@
     "type": "game",
     "url": "https://jdlc-crossy-road.netlify.app/",
     "description": {
-        "en": "<p>A <strong>Crossy Road</strong> clone built with <strong>JavaScript</strong> and <strong>Three.js</strong>. The player controls a character crossing an endless road full of moving vehicles and obstacles, avoiding getting hit.</p>",
-        "es": "<p>Un clon de <strong>Crossy Road</strong> desarrollado con <strong>JavaScript</strong> y <strong>Three.js</strong>. El jugador controla un personaje que cruza una carretera interminable llena de vehículos y obstáculos en movimiento.</p>"
+        "en": "<p>My take on <strong>Crossy Road</strong> built with <strong>JavaScript</strong> and <strong>Three.js</strong>: cross an endless road dodging traffic. Building it taught me what lies behind a game that feels good to play: the game loop, collisions, a world that generates itself as you advance, and animations with weight. It's the kind of interactive 3D I now bring to web projects.</p>",
+        "es": "<p>Mi versión de <strong>Crossy Road</strong> hecha con <strong>JavaScript</strong> y <strong>Three.js</strong>: cruza una carretera interminable esquivando el tráfico. Construirlo me enseñó lo que hay detrás de un juego que se siente bien: el bucle de juego, las colisiones, un mundo que se genera mientras avanzas y animaciones con peso. Es el tipo de 3D interactivo que hoy llevo a proyectos web.</p>"
     },
     "company": "Personal",
     "categories": ["Three.js"],
@@ -69,8 +69,8 @@
     "type": "game",
     "url": "https://globalmon.netlify.app/",
     "description": {
-        "en": "<p>A <strong>Pokémon-style turn-based battle game</strong> built with <strong>JavaScript</strong> and <strong>Phaser</strong>. Features type matchups, animated sprites, and classic RPG combat mechanics inspired by the original Game Boy titles.</p>",
-        "es": "<p>Un juego de <strong>batallas por turnos estilo Pokémon</strong> desarrollado con <strong>JavaScript</strong> y <strong>Phaser</strong>. Incluye ventajas de tipo, sprites animados y mecánicas de combate RPG clásicas inspiradas en los títulos originales de Game Boy.</p>"
+        "en": "<p>A <strong>Pokémon-style turn-based battle</strong> game built with <strong>JavaScript</strong> and <strong>Phaser</strong>, with type advantages, animated sprites and classic RPG combat. Designing the battle system taught me to organise complex rules so they stay predictable and easy to extend, a skill that goes far beyond games.</p>",
+        "es": "<p>Un juego de <strong>batallas por turnos estilo Pokémon</strong> hecho con <strong>JavaScript</strong> y <strong>Phaser</strong>, con ventajas de tipo, sprites animados y combate RPG clásico. Diseñar el sistema de batalla me enseñó a organizar reglas complejas para que sean predecibles y fáciles de ampliar, algo que va mucho más allá de los videojuegos.</p>"
     },
     "company": "Personal",
     "categories": ["Phaser"],
@@ -82,8 +82,8 @@
     "type": "game",
     "url": "https://juanluna.itch.io/tiny-sword",
     "description": {
-        "en": "<p><strong>Tiny Sword</strong> is a <strong>2D action game</strong> built in <strong>Unity</strong>, featuring pixel-art visuals, melee combat, and wave-based enemy encounters. Players battle through dungeons wielding swords against hordes of enemies.</p>",
-        "es": "<p><strong>Tiny Sword</strong> es un <strong>juego de acción 2D</strong> desarrollado en <strong>Unity</strong> con gráficos pixel-art, combate cuerpo a cuerpo y oleadas de enemigos. Los jugadores atraviesan mazmorras blandiendo espadas contra hordas de enemigos.</p>"
+        "en": "<p><strong>Tiny Sword</strong> is a pixel-art <strong>2D action game</strong> made in <strong>Unity</strong>, with melee combat and waves of enemies across dungeons. Here I learned to tune the feel of every hit and to balance difficulty so players stay challenged without getting frustrated: thinking constantly about the experience of the person on the other side.</p>",
+        "es": "<p><strong>Tiny Sword</strong> es un <strong>juego de acción 2D</strong> en pixel art hecho en <strong>Unity</strong>, con combate cuerpo a cuerpo y oleadas de enemigos en mazmorras. Aquí aprendí a afinar la sensación de cada golpe y a balancear la dificultad para que el jugador se sienta retado sin frustrarse: pensar todo el tiempo en la experiencia de quien está del otro lado.</p>"
     },
     "company": "Personal",
     "categories": ["Unity"],
@@ -95,8 +95,8 @@
     "type": "game",
     "url": "https://juanluna.itch.io/arklone",
     "description": {
-        "en": "<p><strong>Arklone</strong> is a <strong>2D arcade game</strong> developed in <strong>Unity</strong>, inspired by classic Arkanoid. The player controls a paddle to bounce a ball and break blocks across multiple levels with increasing difficulty.</p>",
-        "es": "<p><strong>Arklone</strong> es un <strong>juego arcade 2D</strong> desarrollado en <strong>Unity</strong>, inspirado en el clásico Arkanoid. El jugador controla una paleta para rebotar una pelota y romper bloques en niveles de dificultad creciente.</p>"
+        "en": "<p><strong>Arklone</strong> is a <strong>2D arcade game</strong> made in <strong>Unity</strong>, inspired by the classic Arkanoid: bounce the ball and break blocks across increasingly difficult levels. Recreating a classic taught me that simple mechanics demand precision: physics that never fail and a difficulty curve that keeps you saying \"one more try\".</p>",
+        "es": "<p><strong>Arklone</strong> es un <strong>juego arcade 2D</strong> hecho en <strong>Unity</strong>, inspirado en el clásico Arkanoid: rebota la pelota y rompe bloques en niveles cada vez más difíciles. Recrear un clásico me enseñó que las mecánicas simples exigen precisión: una física que nunca falle y una curva de dificultad que te haga decir \"una más\".</p>"
     },
     "company": "Personal",
     "categories": ["Unity"],
@@ -108,8 +108,8 @@
     "type": "game",
     "url": "https://juanluna.itch.io/flight-dash",
     "description": {
-        "en": "<p><strong>Flight Dash</strong> is an <strong>endless runner game</strong> built in <strong>Unity</strong> where the player pilots an aircraft dodging obstacles at increasing speeds. Features procedurally generated environments and a global leaderboard.</p>",
-        "es": "<p><strong>Flight Dash</strong> es un <strong>juego de runner infinito</strong> desarrollado en <strong>Unity</strong> donde el jugador pilota una aeronave esquivando obstáculos a velocidades crecientes. Incluye entornos generados proceduralmente y tabla de clasificación global.</p>"
+        "en": "<p><strong>Flight Dash</strong> is an <strong>endless runner</strong> made in <strong>Unity</strong>: fly an aircraft and dodge obstacles at ever-increasing speed, with procedurally generated environments and a global leaderboard. It taught me to build systems that generate content on their own and to keep performance smooth no matter how long the run lasts.</p>",
+        "es": "<p><strong>Flight Dash</strong> es un <strong>runner infinito</strong> hecho en <strong>Unity</strong>: pilota una aeronave esquivando obstáculos a velocidad creciente, con entornos generados proceduralmente y tabla de clasificación global. Me enseñó a construir sistemas que generan contenido por sí solos y a mantener un rendimiento fluido sin importar cuánto dure la partida.</p>"
     },
     "company": "Personal",
     "categories": ["Unity"],
@@ -121,8 +121,8 @@
     "type": "landing",
     "url": "https://www.finclaro.ai",
     "description": {
-        "en": "<p><strong>Finclaro</strong> is a <strong>fintech platform</strong> that centralizes a company's financial and tax information in one place. I built the <strong>marketing landing page</strong> in <strong>Next.js</strong> and <strong>styled-components</strong>, with <strong>GSAP</strong> animations, solutions and use-case pages, and a demo booking flow, alongside work on the platform's web app and services.</p>",
-        "es": "<p><strong>Finclaro</strong> es una <strong>plataforma fintech</strong> que centraliza la información financiera y fiscal de una empresa en un solo lugar. Desarrollé la <strong>landing page</strong> en <strong>Next.js</strong> y <strong>styled-components</strong>, con animaciones en <strong>GSAP</strong>, páginas de soluciones y casos de uso y un flujo para agendar demos, además de trabajar en la aplicación web y los servicios de la plataforma.</p>"
+        "en": "<p><strong>Finclaro</strong> is a <strong>fintech platform</strong> that brings a company's financial and tax information into one place. I built its <strong>landing page</strong> with <strong>Next.js</strong>, <strong>styled-components</strong> and <strong>GSAP</strong> animations, and also worked on the web app and the platform's services. At a startup I learned to own features end to end, to explain a complex product in a few clear words, and to design every page with one goal: getting the visitor to book a demo.</p>",
+        "es": "<p><strong>Finclaro</strong> es una <strong>plataforma fintech</strong> que reúne en un solo lugar la información financiera y fiscal de una empresa. Construí su <strong>landing page</strong> con <strong>Next.js</strong>, <strong>styled-components</strong> y animaciones en <strong>GSAP</strong>, y trabajé también en la aplicación web y los servicios de la plataforma. En una startup aprendí a hacerme cargo de funcionalidades de punta a punta, a explicar un producto complejo en pocas palabras claras y a diseñar cada página con un objetivo: que el visitante agende una demo.</p>"
     },
     "company": "Finclaro",
     "categories": ["Next.js", "React"],
@@ -134,8 +134,8 @@
     "type": "interactive",
     "url": "https://d2vuibibbo5wah.cloudfront.net/",
     "description": {
-        "en": "<p><strong>Cuadros Vivos</strong> is a <strong>web augmented reality experience</strong> for <strong>adidas</strong>: visitors scan a QR code, point their phone at a painting and watch it come to life. Built with <strong>React</strong>, <strong>three.js</strong> and <strong>MindAR</strong> image tracking running in the browser, with a <strong>Python</strong> API and an admin to compile targets and generate QR codes.</p>",
-        "es": "<p><strong>Cuadros Vivos</strong> es una <strong>experiencia de realidad aumentada web</strong> para <strong>adidas</strong>: el visitante escanea un QR, apunta el celular a un cuadro y lo ve cobrar vida. Construida con <strong>React</strong>, <strong>three.js</strong> y seguimiento de imágenes con <strong>MindAR</strong> en el navegador, con una API en <strong>Python</strong> y un admin para compilar los cuadros y generar los QR.</p>"
+        "en": "<p><strong>Cuadros Vivos</strong> is a <strong>web augmented reality</strong> experience for <strong>adidas</strong>: visitors scan a QR code, point their phone at a painting and watch it come to life, with no app to install. Built with <strong>React</strong>, <strong>three.js</strong> and <strong>MindAR</strong> image tracking, plus a <strong>Python</strong> API and an admin panel to compile paintings and generate QR codes. It taught me to make technology invisible: at a brand event the experience has to work on the first try, on any phone.</p>",
+        "es": "<p><strong>Cuadros Vivos</strong> es una experiencia de <strong>realidad aumentada web</strong> para <strong>adidas</strong>: el visitante escanea un QR, apunta el celular a un cuadro y lo ve cobrar vida, sin instalar ninguna app. Construida con <strong>React</strong>, <strong>three.js</strong> y seguimiento de imágenes con <strong>MindAR</strong>, más una API en <strong>Python</strong> y un admin para compilar los cuadros y generar los QR. Me enseñó a hacer invisible la tecnología: en un evento de marca la experiencia tiene que funcionar al primer intento y en cualquier celular.</p>"
     },
     "company": "Adidas",
     "categories": ["React", "Three.js", "Python"],
@@ -147,8 +147,8 @@
     "type": "interactive",
     "url": "",
     "description": {
-        "en": "<p><strong>Adidas Sorteo</strong> is a <strong>live raffle app</strong> for brand events: attendees register from their phone and the winners are drawn on a big screen with three animated styles (wheel, list and ticket). Built with <strong>Next.js</strong>, <strong>zustand</strong> and a <strong>FastAPI</strong> backend deployed on AWS Lambda.</p>",
-        "es": "<p><strong>Adidas Sorteo</strong> es una <strong>app de sorteos en vivo</strong> para eventos de marca: los asistentes se registran desde el celular y los ganadores se eligen en pantalla grande con tres estilos animados (ruleta, lista y papeleta). Construida con <strong>Next.js</strong>, <strong>zustand</strong> y un backend en <strong>FastAPI</strong> desplegado en AWS Lambda.</p>"
+        "en": "<p><strong>Adidas Sorteo</strong> is a <strong>live raffle app</strong> for brand events: attendees sign up from their phones and winners are drawn on the big screen in three animated styles (wheel, list and ticket). Built with <strong>Next.js</strong>, <strong>zustand</strong> and a <strong>FastAPI</strong> backend on <strong>AWS Lambda</strong>. A live event gives you no second chance, so I learned to design for reliability and to turn a simple draw into a moment the audience celebrates.</p>",
+        "es": "<p><strong>Adidas Sorteo</strong> es una <strong>app de sorteos en vivo</strong> para eventos de marca: los asistentes se registran desde el celular y los ganadores se eligen en pantalla grande con tres estilos animados (ruleta, lista y papeleta). Construida con <strong>Next.js</strong>, <strong>zustand</strong> y un backend en <strong>FastAPI</strong> sobre <strong>AWS Lambda</strong>. Un evento en vivo no da segundas oportunidades, así que aprendí a diseñar pensando en la confiabilidad y a convertir un sorteo simple en un momento que el público celebra.</p>"
     },
     "company": "Adidas",
     "categories": ["Next.js", "React", "Python"],
@@ -160,8 +160,8 @@
     "type": "interactive",
     "url": "https://heinekenstarserve.reactiveart.com/",
     "description": {
-        "en": "<p><strong>Heineken Star Serve</strong> is a <strong>bilingual kiosk experience</strong> where customers rate the perfect serve ritual of a restaurant's Beer Masters. Built with <strong>React</strong>, <strong>TypeScript</strong> and <strong>styled-components</strong>, with a <strong>FastAPI</strong> backend on AWS Lambda and <strong>PostgreSQL</strong> (Aurora DSQL in production).</p>",
-        "es": "<p><strong>Heineken Star Serve</strong> es una <strong>experiencia de kiosco bilingüe</strong> donde los clientes califican el ritual de servido perfecto de los Beer Masters de cada restaurante. Construida con <strong>React</strong>, <strong>TypeScript</strong> y <strong>styled-components</strong>, con backend en <strong>FastAPI</strong> sobre AWS Lambda y <strong>PostgreSQL</strong> (Aurora DSQL en producción).</p>"
+        "en": "<p><strong>Heineken Star Serve</strong> is a <strong>bilingual kiosk</strong> where customers rate the perfect-serve ritual of each restaurant's Beer Masters. Built with <strong>React</strong>, <strong>TypeScript</strong> and <strong>styled-components</strong>, with a <strong>FastAPI</strong> backend on <strong>AWS Lambda</strong> and <strong>PostgreSQL</strong> (Aurora DSQL in production). I learned to design for people who arrive with no instructions and only a few seconds to spare, and to build a serverless backend that stays lean in both cost and maintenance.</p>",
+        "es": "<p><strong>Heineken Star Serve</strong> es un <strong>kiosco bilingüe</strong> donde los clientes califican el ritual de servido perfecto de los Beer Masters de cada restaurante. Construido con <strong>React</strong>, <strong>TypeScript</strong> y <strong>styled-components</strong>, con backend en <strong>FastAPI</strong> sobre <strong>AWS Lambda</strong> y <strong>PostgreSQL</strong> (Aurora DSQL en producción). Aprendí a diseñar para personas que llegan sin instrucciones y con pocos segundos de atención, y a montar un backend serverless que se mantiene liviano en costo y en mantenimiento.</p>"
     },
     "company": "Heineken",
     "categories": ["React", "Python", "PostgreSQL"],
@@ -173,8 +173,8 @@
     "type": "landing",
     "url": "https://cervezacristal-reactiveart.netlify.app/",
     "description": {
-        "en": "<p><strong>Cerveza Cristal Extra Fina</strong> is a <strong>brand landing page</strong> that tells the story of the beer: its four natural ingredients and its highland origin, with video and immersive full-screen sections. Built with <strong>Next.js</strong> and <strong>styled-components</strong>.</p>",
-        "es": "<p><strong>Cerveza Cristal Extra Fina</strong> es una <strong>landing de marca</strong> que cuenta la historia de la cerveza: sus cuatro ingredientes naturales y su origen en las tierras altas, con video y secciones inmersivas a pantalla completa. Construida con <strong>Next.js</strong> y <strong>styled-components</strong>.</p>"
+        "en": "<p><strong>Cerveza Cristal Extra Fina</strong> is a <strong>brand landing page</strong> that tells the beer's story: its four natural ingredients and its highland origin, with video and immersive full-screen sections. Built with <strong>Next.js</strong> and <strong>styled-components</strong>. It taught me to work hand in hand with a brand's creative vision and to keep a video-heavy site fast, because an immersive experience is only worth it if it loads.</p>",
+        "es": "<p><strong>Cerveza Cristal Extra Fina</strong> es una <strong>landing de marca</strong> que cuenta la historia de la cerveza: sus cuatro ingredientes naturales y su origen en las tierras altas, con video y secciones inmersivas a pantalla completa. Construida con <strong>Next.js</strong> y <strong>styled-components</strong>. Me enseñó a trabajar de la mano con la visión creativa de una marca y a mantener rápido un sitio cargado de video, porque una experiencia inmersiva solo vale la pena si carga.</p>"
     },
     "company": "Cervecería Cristal",
     "categories": ["Next.js", "React"],
@@ -186,8 +186,8 @@
     "type": "interactive",
     "url": "https://painter.juandlc.site/",
     "description": {
-        "en": "<p><strong>Painter</strong> is an <strong>interactive photobooth</strong>: the visitor reveals their portrait by painting in the air with their hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong>, driving a virtual paint roller over a canvas mask. Built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>.</p>",
-        "es": "<p><strong>Painter</strong> es un <strong>photobooth interactivo</strong>: la persona revela su retrato pintando en el aire con la mano frente a la cámara. El seguimiento de la mano corre en el navegador con <strong>MediaPipe</strong> y mueve un rodillo virtual sobre una máscara en canvas. Construido con <strong>Next.js</strong>, <strong>zustand</strong> y <strong>motion</strong>.</p>"
+        "en": "<p><strong>Painter</strong> is an <strong>interactive photobooth</strong>: you reveal your portrait by painting in the air with your hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong> and drives a virtual paint roller over a canvas mask, built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>. Getting computer vision to run smoothly in real time pushed me to optimise in depth: moving the tracking to a <strong>Web Worker</strong> so it never blocks the interface and tuning it to perform well on mobile.</p>",
+        "es": "<p><strong>Painter</strong> es un <strong>photobooth interactivo</strong>: revelas tu retrato pintando en el aire con la mano frente a la cámara. El seguimiento de la mano corre en el navegador con <strong>MediaPipe</strong> y mueve un rodillo virtual sobre una máscara en canvas, con <strong>Next.js</strong>, <strong>zustand</strong> y <strong>motion</strong>. Lograr que la visión por computadora corriera fluida en tiempo real me llevó a optimizar a fondo: mover el seguimiento a un <strong>Web Worker</strong> para que nunca bloquee la interfaz y ajustarlo para que rinda bien en celulares.</p>"
     },
     "company": "Personal",
     "categories": ["Next.js", "React"],
@@ -199,8 +199,8 @@
     "type": "landing",
     "url": "",
     "description": {
-        "en": "<p><strong>Hornos Profesionales Italia</strong> is the <strong>landing page</strong> of an Italian professional pizza oven business that also teaches artisan pizza and Italian cooking courses and consults for restaurants. It features a photo gallery with a lightbox, scroll-triggered animations and a WhatsApp-first contact flow. Built with <strong>HTML</strong>, <strong>CSS</strong> and vanilla <strong>JavaScript</strong>.</p>",
-        "es": "<p><strong>Hornos Profesionales Italia</strong> es la <strong>landing page</strong> de un negocio de hornos profesionales para pizza de tradición italiana, que además dicta cursos de pizza artesanal y cocina italiana y asesora restaurantes. Incluye galería de fotos con visor, animaciones al hacer scroll y un flujo de contacto centrado en WhatsApp. Construida con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong> puro.</p>"
+        "en": "<p><strong>Hornos Profesionales Italia</strong> is the <strong>landing page</strong> of an Italian pizza oven business that also teaches artisan pizza and Italian cooking courses and consults for restaurants. Built with <strong>HTML</strong>, <strong>CSS</strong> and vanilla <strong>JavaScript</strong>, with a photo gallery, scroll animations and contact straight to WhatsApp. It taught me to understand a small business first: what its customers need is to see the ovens and talk to someone in one tap, and the fastest solution is often the simplest one.</p>",
+        "es": "<p><strong>Hornos Profesionales Italia</strong> es la <strong>landing page</strong> de un negocio de hornos para pizza de tradición italiana que además dicta cursos de pizza artesanal y cocina italiana y asesora restaurantes. Construida con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong> puro, con galería de fotos, animaciones al hacer scroll y contacto directo por WhatsApp. Me enseñó a entender primero el negocio: lo que sus clientes necesitan es ver los hornos y hablar con alguien en un toque, y la solución más rápida muchas veces es la más simple.</p>"
     },
     "company": "Freelance",
     "categories": ["JavaScript"],
@@ -212,8 +212,8 @@
     "type": "landing",
     "url": "",
     "description": {
-        "en": "<p><strong>Rango Legal</strong> is the <strong>landing page</strong> of a law firm specialised in business insolvency, financial, corporate M&amp;A and tax law. It presents the practice areas, the lead attorney's profile and his academic publications, and closes with a consultation booking section. Built with <strong>HTML</strong>, <strong>Tailwind CSS</strong> and <strong>JavaScript</strong>.</p>",
-        "es": "<p><strong>Rango Legal</strong> es la <strong>landing page</strong> de una firma de abogados especializada en insolvencia empresarial, derecho financiero, corporativo M&amp;A y tributario. Presenta las áreas de práctica, el perfil del abogado y sus publicaciones académicas, y cierra con una sección para agendar consultas. Construida con <strong>HTML</strong>, <strong>Tailwind CSS</strong> y <strong>JavaScript</strong>.</p>"
+        "en": "<p><strong>Rango Legal</strong> is the <strong>landing page</strong> of a law firm specialised in business insolvency, financial, corporate M&amp;A and tax law, presenting its practice areas, the lead attorney's profile and academic publications, and a consultation booking section. Built with <strong>HTML</strong>, <strong>Tailwind CSS</strong> and <strong>JavaScript</strong>. Here I learned that in professional services, design is about building <strong>trust</strong>: a sober tone, clear information and a straight path to contact.</p>",
+        "es": "<p><strong>Rango Legal</strong> es la <strong>landing page</strong> de una firma de abogados especializada en insolvencia empresarial, derecho financiero, corporativo M&amp;A y tributario, con sus áreas de práctica, el perfil del abogado, sus publicaciones académicas y una sección para agendar consultas. Construida con <strong>HTML</strong>, <strong>Tailwind CSS</strong> y <strong>JavaScript</strong>. Aquí aprendí que en servicios profesionales el diseño consiste en generar <strong>confianza</strong>: un tono sobrio, información clara y un camino directo al contacto.</p>"
     },
     "company": "Freelance",
     "categories": ["JavaScript"],
@@ -225,8 +225,8 @@
     "type": "game",
     "url": "https://lunac96.itch.io/pixel-adventure",
     "description": {
-        "en": "<p><strong>Pixel Adventure</strong> is a 2D <strong>platformer</strong> made in <strong>Unity</strong> (URP, new Input System) across five levels: collect fruit, dodge saws, spikes and traps, and reach the trophy against the clock. It has three difficulty levels, unlockable skins, checkpoints, a minimap, rebindable controls and <strong>online co-op</strong> with Netcode for GameObjects. Written in <strong>C#</strong>.</p>",
-        "es": "<p><strong>Pixel Adventure</strong> es un <strong>juego de plataformas</strong> 2D hecho en <strong>Unity</strong> (URP y el nuevo Input System) con cinco niveles: recoge frutas, esquiva sierras, pinchos y trampas y llega al trofeo contra el reloj. Tiene tres dificultades, skins desbloqueables, checkpoints, minimapa, controles reasignables y <strong>cooperativo en línea</strong> con Netcode for GameObjects. Programado en <strong>C#</strong>.</p>"
+        "en": "<p><strong>Pixel Adventure</strong> is a 2D <strong>platformer</strong> made in <strong>Unity</strong> and <strong>C#</strong>, published on itch.io: five levels of fruit, traps and races against the clock, with three difficulty levels, skins, checkpoints, a minimap, rebindable controls and <strong>online co-op</strong> with Netcode for GameObjects. Taking it from idea to a published game, across more than 200 commits, taught me the hardest part of any project: finishing it. Adding multiplayer taught me to keep several players in sync without breaking the experience.</p>",
+        "es": "<p><strong>Pixel Adventure</strong> es un <strong>juego de plataformas</strong> 2D hecho en <strong>Unity</strong> y <strong>C#</strong> y publicado en itch.io: cinco niveles de frutas, trampas y carreras contra el reloj, con tres dificultades, skins, checkpoints, minimapa, controles reasignables y <strong>cooperativo en línea</strong> con Netcode for GameObjects. Llevarlo de la idea a un juego publicado, a lo largo de más de 200 commits, me enseñó lo más difícil de cualquier proyecto: terminarlo. Y sumar el multijugador me enseñó a mantener sincronizados a varios jugadores sin romper la experiencia.</p>"
     },
     "company": "Personal",
     "categories": ["Unity"],
@@ -238,8 +238,8 @@
     "type": "game",
     "url": "",
     "description": {
-        "en": "<p><strong>Kings and Pigs</strong> is a 2D <strong>platformer</strong> in development, made in <strong>Unity</strong>: a human king fights his way through a castle taken over by pigs. It already has movement with wall detection, enemies, collectible diamonds, flag checkpoints that persist across retries, death zones and animated doors that move the player between scenes. Written in <strong>C#</strong>.</p>",
-        "es": "<p><strong>Kings and Pigs</strong> es un <strong>juego de plataformas</strong> 2D en desarrollo, hecho en <strong>Unity</strong>: un rey humano se abre paso por un castillo tomado por cerdos. Ya tiene movimiento con detección de paredes, enemigos, diamantes coleccionables, checkpoints con banderas que se conservan al reintentar, zonas de muerte y puertas animadas que llevan al jugador entre escenas. Programado en <strong>C#</strong>.</p>"
+        "en": "<p><strong>Kings and Pigs</strong> is a 2D <strong>platformer</strong> in development, made in <strong>Unity</strong> and <strong>C#</strong>: a human king fights his way through a castle taken over by pigs. It already has enemies, collectible diamonds, flag checkpoints that persist across retries and animated doors that move the player between scenes. I'm using it to practise clean game architecture: separate systems for state, respawns and scene transitions that grow without getting tangled.</p>",
+        "es": "<p><strong>Kings and Pigs</strong> es un <strong>juego de plataformas</strong> 2D en desarrollo, hecho en <strong>Unity</strong> y <strong>C#</strong>: un rey humano se abre paso por un castillo tomado por cerdos. Ya tiene enemigos, diamantes coleccionables, checkpoints con banderas que se conservan al reintentar y puertas animadas que llevan al jugador entre escenas. Lo uso para practicar una arquitectura de juego limpia: sistemas separados para el estado, la reaparición y las transiciones de escena, que crecen sin enredarse.</p>"
     },
     "company": "Personal",
     "categories": ["Unity"],
