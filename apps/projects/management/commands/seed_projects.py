@@ -59,6 +59,7 @@ class Command(BaseCommand):
             project = Project.objects.create(
                 title=project_data['title'],
                 url=project_data['url'],
+                project_type=project_data.get('type', Project.ProjectType.WEB_APP),
                 description=project_data['description']['es'],  # O cambiar a 'en' según sea necesario
                 company=company,
             )

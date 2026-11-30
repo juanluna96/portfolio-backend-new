@@ -16,7 +16,14 @@ class ProjectDescription(models.Model):
         return f"{self.project.title} - {self.language.name}"
     
 class Project(models.Model):
+    class ProjectType(models.TextChoices):
+        WEB_APP = 'web_app', 'Web app'
+        LANDING = 'landing', 'Landing page'
+        GAME = 'game', 'Game'
+        INTERACTIVE = 'interactive', 'Interactive experience'
+
     title: str = models.CharField(max_length=100)
+    project_type: str = models.CharField(max_length=20, choices=ProjectType.choices, default=ProjectType.WEB_APP)
     url:  str = models.URLField(blank=True)
     description: str = models.TextField()
     # Company is a field that connects to company information

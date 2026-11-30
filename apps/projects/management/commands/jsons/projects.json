@@ -1,6 +1,7 @@
 [
   {
     "title": "Datasistemas Web",
+    "type": "web_app",
     "url": "https://datasistemasweb.com/",
     "description": {
         "en": "<p>It is an online platform that offers <strong>educational institutions</strong> a comprehensive set of solutions for managing <strong>academic information</strong>. It focuses on optimizing processes such as <strong>enrollment</strong>, <strong>planning</strong>, <strong>evaluation</strong>, and <strong>student promotion</strong>, fully aligned with the guidelines established in the <strong>Unified Regulatory Decree for the Education Sector No. 1075 of 2015</strong>.</p>",
@@ -13,6 +14,7 @@
   },
   {
     "title": "Konecta",
+    "type": "web_app",
     "url": "https://www.konecta-group.com/",
     "description": {
         "en": "<p>I worked on <strong>Jarvis</strong>, a virtual assistant that automates repetitive tasks, allowing the team to focus on <strong>human interactions</strong> and deliver superior service. I also contributed to <strong>Cosmos</strong>, a communication channel by Konecta that improves the distribution of <strong>guidelines</strong> and <strong>protocols</strong> to enhance team efficiency.</p>",
@@ -25,6 +27,7 @@
   },
   {
     "title": "Propiedades.com",
+    "type": "web_app",
     "url": "https://www.propiedades.com/",
     "description": {
         "en": "<p><strong>Propiedades.com</strong> is a modern company with a digital platform free of <strong>advertisements</strong> and extra content, offering added value to the property <strong>buying</strong>, <strong>selling</strong>, or <strong>renting</strong> process. The platform focuses on providing <strong>useful services</strong> that simplify important decision-making when listing or finding properties for sale or rent.</p>",
@@ -37,6 +40,7 @@
   },
   {
     "title": "Weather App",
+    "type": "web_app",
     "url": "https://weatherapp-jdl.netlify.app/",
     "description": {
         "en": "<p>I developed a <strong>weather application</strong> that provides detailed weather data, including <strong>wind speed</strong>, <strong>humidity</strong>, <strong>atmospheric pressure</strong>, and <strong>visibility</strong>. The app displays temperatures in both <strong>Fahrenheit</strong> and <strong>Celsius</strong> and allows users to search for weather conditions in various <strong>cities</strong> and <strong>locations</strong>.</p>",
@@ -49,6 +53,7 @@
   },
   {
     "title": "Crossy Road",
+    "type": "game",
     "url": "https://jdlc-crossy-road.netlify.app/",
     "description": {
         "en": "<p>A <strong>Crossy Road</strong> clone built with <strong>JavaScript</strong> and <strong>Three.js</strong>. The player controls a character crossing an endless road full of moving vehicles and obstacles, avoiding getting hit.</p>",
@@ -61,6 +66,7 @@
   },
   {
     "title": "Pokemon Type Game",
+    "type": "game",
     "url": "https://globalmon.netlify.app/",
     "description": {
         "en": "<p>A <strong>Pokémon-style turn-based battle game</strong> built with <strong>JavaScript</strong> and <strong>Phaser</strong>. Features type matchups, animated sprites, and classic RPG combat mechanics inspired by the original Game Boy titles.</p>",
@@ -73,6 +79,7 @@
   },
   {
     "title": "Tiny Sword",
+    "type": "game",
     "url": "https://juanluna.itch.io/tiny-sword",
     "description": {
         "en": "<p><strong>Tiny Sword</strong> is a <strong>2D action game</strong> built in <strong>Unity</strong>, featuring pixel-art visuals, melee combat, and wave-based enemy encounters. Players battle through dungeons wielding swords against hordes of enemies.</p>",
@@ -85,6 +92,7 @@
   },
   {
     "title": "Arklone",
+    "type": "game",
     "url": "https://juanluna.itch.io/arklone",
     "description": {
         "en": "<p><strong>Arklone</strong> is a <strong>2D arcade game</strong> developed in <strong>Unity</strong>, inspired by classic Arkanoid. The player controls a paddle to bounce a ball and break blocks across multiple levels with increasing difficulty.</p>",
@@ -97,6 +105,7 @@
   },
   {
     "title": "Flight Dash",
+    "type": "game",
     "url": "https://juanluna.itch.io/flight-dash",
     "description": {
         "en": "<p><strong>Flight Dash</strong> is an <strong>endless runner game</strong> built in <strong>Unity</strong> where the player pilots an aircraft dodging obstacles at increasing speeds. Features procedurally generated environments and a global leaderboard.</p>",
@@ -109,6 +118,7 @@
   },
   {
     "title": "Finclaro",
+    "type": "landing",
     "url": "https://www.finclaro.ai",
     "description": {
         "en": "<p><strong>Finclaro</strong> is a <strong>fintech platform</strong> that centralizes a company's financial and tax information in one place. I built the <strong>marketing landing page</strong> in <strong>Next.js</strong> and <strong>styled-components</strong>, with <strong>GSAP</strong> animations, solutions and use-case pages, and a demo booking flow, alongside work on the platform's web app and services.</p>",
@@ -121,6 +131,7 @@
   },
   {
     "title": "Adidas Cuadros Vivos",
+    "type": "interactive",
     "url": "https://d2vuibibbo5wah.cloudfront.net/",
     "description": {
         "en": "<p><strong>Cuadros Vivos</strong> is a <strong>web augmented reality experience</strong> for <strong>adidas</strong>: visitors scan a QR code, point their phone at a painting and watch it come to life. Built with <strong>React</strong>, <strong>three.js</strong> and <strong>MindAR</strong> image tracking running in the browser, with a <strong>Python</strong> API and an admin to compile targets and generate QR codes.</p>",
@@ -133,6 +144,7 @@
   },
   {
     "title": "Adidas Sorteo",
+    "type": "interactive",
     "url": "",
     "description": {
         "en": "<p><strong>Adidas Sorteo</strong> is a <strong>live raffle app</strong> for brand events: attendees register from their phone and the winners are drawn on a big screen with three animated styles (wheel, list and ticket). Built with <strong>Next.js</strong>, <strong>zustand</strong> and a <strong>FastAPI</strong> backend deployed on AWS Lambda.</p>",
@@ -145,6 +157,7 @@
   },
   {
     "title": "Heineken Star Serve",
+    "type": "interactive",
     "url": "https://heinekenstarserve.reactiveart.com/",
     "description": {
         "en": "<p><strong>Heineken Star Serve</strong> is a <strong>bilingual kiosk experience</strong> where customers rate the perfect serve ritual of a restaurant's Beer Masters. Built with <strong>React</strong>, <strong>TypeScript</strong> and <strong>styled-components</strong>, with a <strong>FastAPI</strong> backend on AWS Lambda and <strong>PostgreSQL</strong> (Aurora DSQL in production).</p>",
@@ -157,6 +170,7 @@
   },
   {
     "title": "Cerveza Cristal",
+    "type": "landing",
     "url": "https://cervezacristal-reactiveart.netlify.app/",
     "description": {
         "en": "<p><strong>Cerveza Cristal Extra Fina</strong> is a <strong>brand landing page</strong> that tells the story of the beer: its four natural ingredients and its highland origin, with video and immersive full-screen sections. Built with <strong>Next.js</strong> and <strong>styled-components</strong>.</p>",
@@ -169,6 +183,7 @@
   },
   {
     "title": "Reactive Painter",
+    "type": "interactive",
     "url": "",
     "description": {
         "en": "<p><strong>Reactive Painter</strong> is an <strong>interactive photobooth</strong>: the visitor reveals their portrait by painting in the air with their hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong>, driving a virtual paint roller over a canvas mask. Built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>.</p>",
