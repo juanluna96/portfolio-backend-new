@@ -106,5 +106,77 @@
     "categories": ["Unity"],
     "languages": ["en", "es"],
     "images": ["FlightDash.jpg"]
+  },
+  {
+    "title": "Finclaro",
+    "url": "https://www.finclaro.ai",
+    "description": {
+        "en": "<p><strong>Finclaro</strong> is a <strong>fintech platform</strong> that centralizes a company's financial and tax information in one place. I built the <strong>marketing landing page</strong> in <strong>Next.js</strong> and <strong>styled-components</strong>, with <strong>GSAP</strong> animations, solutions and use-case pages, and a demo booking flow, alongside work on the platform's web app and services.</p>",
+        "es": "<p><strong>Finclaro</strong> es una <strong>plataforma fintech</strong> que centraliza la información financiera y fiscal de una empresa en un solo lugar. Desarrollé la <strong>landing page</strong> en <strong>Next.js</strong> y <strong>styled-components</strong>, con animaciones en <strong>GSAP</strong>, páginas de soluciones y casos de uso y un flujo para agendar demos, además de trabajar en la aplicación web y los servicios de la plataforma.</p>"
+    },
+    "company": "Finclaro",
+    "categories": ["Next.js", "React"],
+    "languages": ["en", "es"],
+    "images": ["Finclaro.jpg", "Finclaro_1.jpg"]
+  },
+  {
+    "title": "Adidas Cuadros Vivos",
+    "url": "https://d2vuibibbo5wah.cloudfront.net/",
+    "description": {
+        "en": "<p><strong>Cuadros Vivos</strong> is a <strong>web augmented reality experience</strong> for <strong>adidas</strong>: visitors scan a QR code, point their phone at a painting and watch it come to life. Built with <strong>React</strong>, <strong>three.js</strong> and <strong>MindAR</strong> image tracking running in the browser, with a <strong>Python</strong> API and an admin to compile targets and generate QR codes.</p>",
+        "es": "<p><strong>Cuadros Vivos</strong> es una <strong>experiencia de realidad aumentada web</strong> para <strong>adidas</strong>: el visitante escanea un QR, apunta el celular a un cuadro y lo ve cobrar vida. Construida con <strong>React</strong>, <strong>three.js</strong> y seguimiento de imágenes con <strong>MindAR</strong> en el navegador, con una API en <strong>Python</strong> y un admin para compilar los cuadros y generar los QR.</p>"
+    },
+    "company": "Adidas",
+    "categories": ["React", "Three.js", "Python"],
+    "languages": ["en", "es"],
+    "images": ["AdidasCuadrosVivos.jpg"]
+  },
+  {
+    "title": "Adidas Sorteo",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Adidas Sorteo</strong> is a <strong>live raffle app</strong> for brand events: attendees register from their phone and the winners are drawn on a big screen with three animated styles (wheel, list and ticket). Built with <strong>Next.js</strong>, <strong>zustand</strong> and a <strong>FastAPI</strong> backend deployed on AWS Lambda.</p>",
+        "es": "<p><strong>Adidas Sorteo</strong> es una <strong>app de sorteos en vivo</strong> para eventos de marca: los asistentes se registran desde el celular y los ganadores se eligen en pantalla grande con tres estilos animados (ruleta, lista y papeleta). Construida con <strong>Next.js</strong>, <strong>zustand</strong> y un backend en <strong>FastAPI</strong> desplegado en AWS Lambda.</p>"
+    },
+    "company": "Adidas",
+    "categories": ["Next.js", "React", "Python"],
+    "languages": ["en", "es"],
+    "images": ["AdidasSorteo.jpg", "AdidasSorteo_1.jpg", "AdidasSorteo_2.jpg", "AdidasSorteo_3.jpg"]
+  },
+  {
+    "title": "Heineken Star Serve",
+    "url": "https://heinekenstarserve.reactiveart.com/",
+    "description": {
+        "en": "<p><strong>Heineken Star Serve</strong> is a <strong>bilingual kiosk experience</strong> where customers rate the perfect serve ritual of a restaurant's Beer Masters. Built with <strong>React</strong>, <strong>TypeScript</strong> and <strong>styled-components</strong>, with a <strong>FastAPI</strong> backend on AWS Lambda and <strong>PostgreSQL</strong> (Aurora DSQL in production).</p>",
+        "es": "<p><strong>Heineken Star Serve</strong> es una <strong>experiencia de kiosco bilingüe</strong> donde los clientes califican el ritual de servido perfecto de los Beer Masters de cada restaurante. Construida con <strong>React</strong>, <strong>TypeScript</strong> y <strong>styled-components</strong>, con backend en <strong>FastAPI</strong> sobre AWS Lambda y <strong>PostgreSQL</strong> (Aurora DSQL en producción).</p>"
+    },
+    "company": "Heineken",
+    "categories": ["React", "Python", "PostgreSQL"],
+    "languages": ["en", "es"],
+    "images": ["HeinekenStarServe.jpg"]
+  },
+  {
+    "title": "Cerveza Cristal",
+    "url": "https://cervezacristal-reactiveart.netlify.app/",
+    "description": {
+        "en": "<p><strong>Cerveza Cristal Extra Fina</strong> is a <strong>brand landing page</strong> that tells the story of the beer: its four natural ingredients and its highland origin, with video and immersive full-screen sections. Built with <strong>Next.js</strong> and <strong>styled-components</strong>.</p>",
+        "es": "<p><strong>Cerveza Cristal Extra Fina</strong> es una <strong>landing de marca</strong> que cuenta la historia de la cerveza: sus cuatro ingredientes naturales y su origen en las tierras altas, con video y secciones inmersivas a pantalla completa. Construida con <strong>Next.js</strong> y <strong>styled-components</strong>.</p>"
+    },
+    "company": "Cervecería Cristal",
+    "categories": ["Next.js", "React"],
+    "languages": ["en", "es"],
+    "images": ["CervezaCristal.jpg"]
+  },
+  {
+    "title": "Reactive Painter",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Reactive Painter</strong> is an <strong>interactive photobooth</strong>: the visitor reveals their portrait by painting in the air with their hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong>, driving a virtual paint roller over a canvas mask. Built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>.</p>",
+        "es": "<p><strong>Reactive Painter</strong> es un <strong>photobooth interactivo</strong>: la persona revela su retrato pintando en el aire con la mano frente a la cámara. El seguimiento de la mano corre en el navegador con <strong>MediaPipe</strong> y mueve un rodillo virtual sobre una máscara en canvas. Construido con <strong>Next.js</strong>, <strong>zustand</strong> y <strong>motion</strong>.</p>"
+    },
+    "company": "Freelance",
+    "categories": ["Next.js", "React"],
+    "languages": ["en", "es"],
+    "images": ["ReactivePainter.jpg"]
   }
 ]

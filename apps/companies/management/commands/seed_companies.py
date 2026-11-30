@@ -28,6 +28,31 @@ class Command(BaseCommand):
                 "position": '{ "en": "FullStack Dev", "es": "Desarrollador FullStack" }',
                 "image": "images/companies/Personal.jpg"
             },
+            {
+                "name": "Finclaro",
+                "position": '{ "en": "FullStack Developer", "es": "Desarrollador FullStack" }',
+                "image": "images/companies/Finclaro.png"
+            },
+            {
+                "name": "Adidas",
+                "position": '{ "en": "Freelancer Developer", "es": "Desarrollador Freelance" }',
+                "image": "images/companies/Adidas.png"
+            },
+            {
+                "name": "Heineken",
+                "position": '{ "en": "Freelancer Developer", "es": "Desarrollador Freelance" }',
+                "image": "images/companies/Heineken.png"
+            },
+            {
+                "name": "Cervecería Cristal",
+                "position": '{ "en": "Freelancer Developer", "es": "Desarrollador Freelance" }',
+                "image": "images/companies/Cristal.png"
+            },
+            {
+                "name": "Freelance",
+                "position": '{ "en": "Freelancer Developer", "es": "Desarrollador Freelance" }',
+                "image": "images/companies/Personal.jpg"
+            },
         ]
 
         for company_data in companies:
