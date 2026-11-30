@@ -49,6 +49,11 @@ class Command(BaseCommand):
                 "image": "images/companies/Cristal.png"
             },
             {
+                "name": "Reactive",
+                "position": '{ "en": "FullStack Developer", "es": "Desarrollador FullStack" }',
+                "image": "images/companies/Reactive.png"
+            },
+            {
                 "name": "Freelance",
                 "position": '{ "en": "Freelancer Developer", "es": "Desarrollador Freelance" }',
                 "image": "images/companies/Personal.jpg"

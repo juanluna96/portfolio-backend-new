@@ -21,7 +21,7 @@
         "es": "<p>Participé en el desarrollo de <strong>Jarvis</strong>, un asistente virtual que automatiza tareas repetitivas, permitiendo al equipo centrarse en <strong>interacciones humanas</strong> y ofrecer un servicio superior. También trabajé en <strong>Cosmos</strong>, un canal de comunicación de Konecta que mejora la difusión de <strong>normativas</strong> y <strong>guías</strong> para optimizar el trabajo del equipo.</p>"
     },
     "company": "Konecta",
-    "categories": ["Angular", "PHP", "CodeIgniter", "MySQL", "MongoDB", "Node.js", "Javascript"],
+    "categories": ["Angular", "PHP", "CodeIgniter", "MySQL", "MongoDB", "Node.js", "JavaScript"],
     "languages": ["en", "es"],
     "images": ["Konecta.jpg"]
   },
@@ -34,7 +34,7 @@
         "es": "<p><strong>Propiedades.com</strong> es una empresa moderna con una plataforma digital libre de <strong>publicidad</strong> y contenidos adicionales, que aporta valor al proceso de <strong>compra-venta</strong> o <strong>renta</strong> de propiedades. La plataforma está diseñada con un enfoque en <strong>servicios útiles</strong> que facilitan la toma de decisiones importantes al ofrecer o buscar propiedades en venta o renta.</p>"
     },
     "company": "Habi",
-    "categories": ["React", "Next.js", "PHP", "MySQL", "MongoDB", "Python", "Javascript"],
+    "categories": ["React", "Next.js", "PHP", "MySQL", "MongoDB", "Python", "JavaScript"],
     "languages": ["en", "es"],
     "images": ["Propiedades.jpg", "Propiedades_1.jpg", "Propiedades_2.jpg"]
   },
@@ -47,7 +47,7 @@
         "es": "<p>Desarrollé una <strong>aplicación de clima</strong> que ofrece datos meteorológicos detallados, como <strong>velocidad del viento</strong>, <strong>humedad</strong>, <strong>presión atmosférica</strong> y <strong>visibilidad</strong>. La aplicación muestra las temperaturas en <strong>Fahrenheit</strong> y <strong>Celsius</strong>, y permite buscar las condiciones meteorológicas en diferentes <strong>ciudades</strong> y <strong>localidades</strong>.</p>"
     },
     "company": "Personal",
-    "categories": ["React", "Django", "Javascript", "PostgresSQL"],
+    "categories": ["React", "Django", "JavaScript", "PostgreSQL"],
     "languages": ["en", "es"],
     "images": ["WeatherApp.jpg", "WeatherApp_1.jpg"]
   },
@@ -182,16 +182,68 @@
     "images": ["CervezaCristal.jpg"]
   },
   {
-    "title": "Reactive Painter",
+    "title": "Painter",
     "type": "interactive",
-    "url": "",
+    "url": "https://painter.juandlc.site/",
     "description": {
-        "en": "<p><strong>Reactive Painter</strong> is an <strong>interactive photobooth</strong>: the visitor reveals their portrait by painting in the air with their hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong>, driving a virtual paint roller over a canvas mask. Built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>.</p>",
-        "es": "<p><strong>Reactive Painter</strong> es un <strong>photobooth interactivo</strong>: la persona revela su retrato pintando en el aire con la mano frente a la cámara. El seguimiento de la mano corre en el navegador con <strong>MediaPipe</strong> y mueve un rodillo virtual sobre una máscara en canvas. Construido con <strong>Next.js</strong>, <strong>zustand</strong> y <strong>motion</strong>.</p>"
+        "en": "<p><strong>Painter</strong> is an <strong>interactive photobooth</strong>: the visitor reveals their portrait by painting in the air with their hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong>, driving a virtual paint roller over a canvas mask. Built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>.</p>",
+        "es": "<p><strong>Painter</strong> es un <strong>photobooth interactivo</strong>: la persona revela su retrato pintando en el aire con la mano frente a la cámara. El seguimiento de la mano corre en el navegador con <strong>MediaPipe</strong> y mueve un rodillo virtual sobre una máscara en canvas. Construido con <strong>Next.js</strong>, <strong>zustand</strong> y <strong>motion</strong>.</p>"
     },
-    "company": "Freelance",
+    "company": "Personal",
     "categories": ["Next.js", "React"],
     "languages": ["en", "es"],
     "images": ["ReactivePainter.jpg"]
+  },
+  {
+    "title": "Hornos Colombia",
+    "type": "landing",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Hornos Profesionales Italia</strong> is the <strong>landing page</strong> of an Italian professional pizza oven business that also teaches artisan pizza and Italian cooking courses and consults for restaurants. It features a photo gallery with a lightbox, scroll-triggered animations and a WhatsApp-first contact flow. Built with <strong>HTML</strong>, <strong>CSS</strong> and vanilla <strong>JavaScript</strong>.</p>",
+        "es": "<p><strong>Hornos Profesionales Italia</strong> es la <strong>landing page</strong> de un negocio de hornos profesionales para pizza de tradición italiana, que además dicta cursos de pizza artesanal y cocina italiana y asesora restaurantes. Incluye galería de fotos con visor, animaciones al hacer scroll y un flujo de contacto centrado en WhatsApp. Construida con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong> puro.</p>"
+    },
+    "company": "Freelance",
+    "categories": ["JavaScript"],
+    "languages": ["en", "es"],
+    "images": ["HornosColombia.jpg", "HornosColombia_1.jpg", "HornosColombia_2.jpg"]
+  },
+  {
+    "title": "Rango Legal",
+    "type": "landing",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Rango Legal</strong> is the <strong>landing page</strong> of a law firm specialised in business insolvency, financial, corporate M&amp;A and tax law. It presents the practice areas, the lead attorney's profile and his academic publications, and closes with a consultation booking section. Built with <strong>HTML</strong>, <strong>Tailwind CSS</strong> and <strong>JavaScript</strong>.</p>",
+        "es": "<p><strong>Rango Legal</strong> es la <strong>landing page</strong> de una firma de abogados especializada en insolvencia empresarial, derecho financiero, corporativo M&amp;A y tributario. Presenta las áreas de práctica, el perfil del abogado y sus publicaciones académicas, y cierra con una sección para agendar consultas. Construida con <strong>HTML</strong>, <strong>Tailwind CSS</strong> y <strong>JavaScript</strong>.</p>"
+    },
+    "company": "Freelance",
+    "categories": ["JavaScript"],
+    "languages": ["en", "es"],
+    "images": ["RangoLegal.jpg", "RangoLegal_1.jpg", "RangoLegal_2.jpg"]
+  },
+  {
+    "title": "Pixel Adventure",
+    "type": "game",
+    "url": "https://lunac96.itch.io/pixel-adventure",
+    "description": {
+        "en": "<p><strong>Pixel Adventure</strong> is a 2D <strong>platformer</strong> made in <strong>Unity</strong> (URP, new Input System) across five levels: collect fruit, dodge saws, spikes and traps, and reach the trophy against the clock. It has three difficulty levels, unlockable skins, checkpoints, a minimap, rebindable controls and <strong>online co-op</strong> with Netcode for GameObjects. Written in <strong>C#</strong>.</p>",
+        "es": "<p><strong>Pixel Adventure</strong> es un <strong>juego de plataformas</strong> 2D hecho en <strong>Unity</strong> (URP y el nuevo Input System) con cinco niveles: recoge frutas, esquiva sierras, pinchos y trampas y llega al trofeo contra el reloj. Tiene tres dificultades, skins desbloqueables, checkpoints, minimapa, controles reasignables y <strong>cooperativo en línea</strong> con Netcode for GameObjects. Programado en <strong>C#</strong>.</p>"
+    },
+    "company": "Personal",
+    "categories": ["Unity"],
+    "languages": ["en", "es"],
+    "images": ["PixelAdventure.jpg", "PixelAdventure_1.jpg", "PixelAdventure_2.jpg", "PixelAdventure_3.jpg"]
+  },
+  {
+    "title": "Kings and Pigs",
+    "type": "game",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Kings and Pigs</strong> is a 2D <strong>platformer</strong> in development, made in <strong>Unity</strong>: a human king fights his way through a castle taken over by pigs. It already has movement with wall detection, enemies, collectible diamonds, flag checkpoints that persist across retries, death zones and animated doors that move the player between scenes. Written in <strong>C#</strong>.</p>",
+        "es": "<p><strong>Kings and Pigs</strong> es un <strong>juego de plataformas</strong> 2D en desarrollo, hecho en <strong>Unity</strong>: un rey humano se abre paso por un castillo tomado por cerdos. Ya tiene movimiento con detección de paredes, enemigos, diamantes coleccionables, checkpoints con banderas que se conservan al reintentar, zonas de muerte y puertas animadas que llevan al jugador entre escenas. Programado en <strong>C#</strong>.</p>"
+    },
+    "company": "Personal",
+    "categories": ["Unity"],
+    "languages": ["en", "es"],
+    "images": ["KingsAndPigs.jpg"]
   }
 ]
