@@ -34,6 +34,10 @@ class Project(models.Model):
     language = models.ManyToManyField(Language,related_name='projects', blank=True)
     # Images
     images = models.ManyToManyField(ImageProject, related_name='projects', blank=True)
+    # Id del proyecto en la app que lo publicó (p. ej. "kova-12"); vacío en los proyectos del seed
+    external_id: str = models.CharField(max_length=64, blank=True, default='', db_index=True)
+    # Huella de los datos que llegaron de Kova: si no cambia, la sincronización no lo reescribe
+    external_checksum: str = models.CharField(max_length=64, blank=True, default='')
     # Dates from creation and modification
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now_add=True)

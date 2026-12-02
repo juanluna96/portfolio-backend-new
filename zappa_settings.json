@@ -21,6 +21,12 @@
         },
         "timeout_seconds": 300,
         "keep_warm_expression": "rate(4 minutes)",
+        "events": [
+            {
+                "function": "apps.projects.kova_sync.scheduled_sync",
+                "expression": "rate(15 minutes)"
+            }
+        ],
         "environment_variables": {
             "STAGE": "dev"
         }
@@ -47,6 +53,12 @@
         },
         "timeout_seconds": 300,
         "keep_warm_expression": "rate(4 minutes)",
+        "events": [
+            {
+                "function": "apps.projects.kova_sync.scheduled_sync",
+                "expression": "rate(15 minutes)"
+            }
+        ],
         "environment_variables": {
             "STAGE": "prod"
         }

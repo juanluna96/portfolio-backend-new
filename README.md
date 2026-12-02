@@ -177,3 +177,18 @@ Licencia
 --------
 
 Este proyecto está bajo la Licencia MIT. Para más detalles, consulta el archivo `LICENSE`.
+
+## Proyectos desde Kova
+
+Los proyectos que publicas en Kova se sincronizan solos cada 15 minutos (evento de Zappa
+`apps.projects.kova_sync.scheduled_sync`) o a mano con `python manage.py sync_kova`.
+Kova no envía nada: este backend lee `GET {KOVA_API_URL}/portfolio/projects` con una API key.
+
+| Variable | Valor |
+| --- | --- |
+| `KOVA_API_URL` | La API de Kova terminada en `/api`, p. ej. `https://tu-kova.com/api` |
+| `KOVA_API_KEY` | Una key de **solo lectura** creada en Kova → Ajustes → API |
+| `KOVA_COMPANY` | Compañía del portafolio a la que se asignan (por defecto `Freelance`) |
+
+Cada proyecto se actualiza por su `external_id` (`kova-12`); los que retiras en Kova se borran aquí.
+Los del seed no se tocan. Las categorías salen del stack del proyecto (las que existan aquí con ese nombre).

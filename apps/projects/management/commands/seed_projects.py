@@ -25,10 +25,10 @@ class Command(BaseCommand):
         with open(json_path, 'r', encoding='utf-8') as file:
             projects_data = json.load(file)
 
-        # Eliminar todos los proyectos existentes
-        self.stdout.write(self.style.WARNING('Eliminando todos los proyectos existentes...'))
-        Project.objects.all().delete()
-        self.stdout.write(self.style.SUCCESS('Todos los proyectos han sido eliminados.'))
+        # Eliminar los proyectos del seed; los publicados desde Kova (external_id) se conservan
+        self.stdout.write(self.style.WARNING('Eliminando los proyectos del seed...'))
+        Project.objects.filter(external_id='').delete()
+        self.stdout.write(self.style.SUCCESS('Proyectos del seed eliminados.'))
 
         for project_data in projects_data:
             # Buscar la compañía por nombre
