@@ -60,6 +60,7 @@ class Command(BaseCommand):
                 title=project_data['title'],
                 url=project_data['url'],
                 project_type=project_data.get('type', Project.ProjectType.WEB_APP),
+                niche=project_data.get('niche', ''),
                 description=project_data['description']['es'],  # O cambiar a 'en' según sea necesario
                 company=company,
             )

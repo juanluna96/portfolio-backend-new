@@ -2,6 +2,7 @@
   {
     "title": "Datasistemas Web",
     "type": "web_app",
+    "niche": "education",
     "url": "https://datasistemasweb.com/",
     "description": {
         "en": "<p>A platform that helps <strong>schools</strong> manage enrollment, planning, grading and student promotion in line with Colombia's <strong>Decree 1075 of 2015</strong>. This is where I learned to turn dense regulation into clear business rules, and to build with <strong>React</strong> and <strong>Laravel</strong> a system that institutions trust with their academic records: software that simply cannot get a grade or a student wrong.</p>",
@@ -15,6 +16,7 @@
   {
     "title": "Konecta",
     "type": "web_app",
+    "niche": "business",
     "url": "https://www.konecta-group.com/",
     "description": {
         "en": "<p>At Konecta I worked on <strong>Jarvis</strong>, a virtual assistant that automates repetitive tasks, and on <strong>Cosmos</strong>, the internal channel for sharing policies and guides. It was my school for working in <strong>large teams</strong>: understanding how other departments work before writing a line of code, moving between <strong>Angular</strong>, <strong>CodeIgniter</strong> and <strong>Node.js</strong> in the same product, and measuring success by the time we gave back to people so they could focus on customers.</p>",
@@ -28,6 +30,7 @@
   {
     "title": "Propiedades.com",
     "type": "web_app",
+    "niche": "real_estate",
     "url": "https://www.propiedades.com/",
     "description": {
         "en": "<p><strong>Propiedades.com</strong> is an ad-free real estate platform for buying, selling and renting homes. Working on a product already in production taught me to change code carefully, to move comfortably between a <strong>React</strong> / <strong>Next.js</strong> frontend and services in <strong>PHP</strong> and <strong>Python</strong>, and to design every feature for someone who is making one of the biggest decisions of their life.</p>",
@@ -41,6 +44,7 @@
   {
     "title": "Weather App",
     "type": "web_app",
+    "niche": "productivity",
     "url": "https://weatherapp-jdl.netlify.app/",
     "description": {
         "en": "<p>A weather app with wind, humidity, pressure and visibility, in Celsius and Fahrenheit, searchable by city. A small project where I practised the full cycle end to end: a <strong>Django</strong> backend with <strong>PostgreSQL</strong>, a <strong>React</strong> frontend, and the craft of taking raw external data and presenting it so anyone understands it at a glance.</p>",
@@ -54,6 +58,7 @@
   {
     "title": "Crossy Road",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://jdlc-crossy-road.netlify.app/",
     "description": {
         "en": "<p>My take on <strong>Crossy Road</strong> built with <strong>JavaScript</strong> and <strong>Three.js</strong>: cross an endless road dodging traffic. Building it taught me what lies behind a game that feels good to play: the game loop, collisions, a world that generates itself as you advance, and animations with weight. It's the kind of interactive 3D I now bring to web projects.</p>",
@@ -67,6 +72,7 @@
   {
     "title": "Pokemon Type Game",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://globalmon.netlify.app/",
     "description": {
         "en": "<p>A <strong>Pokémon-style turn-based battle</strong> game built with <strong>JavaScript</strong> and <strong>Phaser</strong>, with type advantages, animated sprites and classic RPG combat. Designing the battle system taught me to organise complex rules so they stay predictable and easy to extend, a skill that goes far beyond games.</p>",
@@ -80,6 +86,7 @@
   {
     "title": "Tiny Sword",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://juanluna.itch.io/tiny-sword",
     "description": {
         "en": "<p><strong>Tiny Sword</strong> is a pixel-art <strong>2D action game</strong> made in <strong>Unity</strong>, with melee combat and waves of enemies across dungeons. Here I learned to tune the feel of every hit and to balance difficulty so players stay challenged without getting frustrated: thinking constantly about the experience of the person on the other side.</p>",
@@ -93,6 +100,7 @@
   {
     "title": "Arklone",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://juanluna.itch.io/arklone",
     "description": {
         "en": "<p><strong>Arklone</strong> is a <strong>2D arcade game</strong> made in <strong>Unity</strong>, inspired by the classic Arkanoid: bounce the ball and break blocks across increasingly difficult levels. Recreating a classic taught me that simple mechanics demand precision: physics that never fail and a difficulty curve that keeps you saying \"one more try\".</p>",
@@ -106,6 +114,7 @@
   {
     "title": "Flight Dash",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://juanluna.itch.io/flight-dash",
     "description": {
         "en": "<p><strong>Flight Dash</strong> is an <strong>endless runner</strong> made in <strong>Unity</strong>: fly an aircraft and dodge obstacles at ever-increasing speed, with procedurally generated environments and a global leaderboard. It taught me to build systems that generate content on their own and to keep performance smooth no matter how long the run lasts.</p>",
@@ -119,6 +128,7 @@
   {
     "title": "Finclaro",
     "type": "landing",
+    "niche": "finance",
     "url": "https://www.finclaro.ai",
     "description": {
         "en": "<p><strong>Finclaro</strong> is a <strong>fintech platform</strong> that brings a company's financial and tax information into one place. I built its <strong>landing page</strong> with <strong>Next.js</strong>, <strong>styled-components</strong> and <strong>GSAP</strong> animations, and also worked on the web app and the platform's services. At a startup I learned to own features end to end, to explain a complex product in a few clear words, and to design every page with one goal: getting the visitor to book a demo.</p>",
@@ -132,6 +142,7 @@
   {
     "title": "Adidas Cuadros Vivos",
     "type": "interactive",
+    "niche": "retail",
     "url": "https://d2vuibibbo5wah.cloudfront.net/",
     "description": {
         "en": "<p><strong>Cuadros Vivos</strong> is a <strong>web augmented reality</strong> experience for <strong>adidas</strong>: visitors scan a QR code, point their phone at a painting and watch it come to life, with no app to install. Built with <strong>React</strong>, <strong>three.js</strong> and <strong>MindAR</strong> image tracking, plus a <strong>Python</strong> API and an admin panel to compile paintings and generate QR codes. It taught me to make technology invisible: at a brand event the experience has to work on the first try, on any phone.</p>",
@@ -145,6 +156,7 @@
   {
     "title": "Adidas Sorteo",
     "type": "interactive",
+    "niche": "retail",
     "url": "",
     "description": {
         "en": "<p><strong>Adidas Sorteo</strong> is a <strong>live raffle app</strong> for brand events: attendees sign up from their phones and winners are drawn on the big screen in three animated styles (wheel, list and ticket). Built with <strong>Next.js</strong>, <strong>zustand</strong> and a <strong>FastAPI</strong> backend on <strong>AWS Lambda</strong>. A live event gives you no second chance, so I learned to design for reliability and to turn a simple draw into a moment the audience celebrates.</p>",
@@ -158,6 +170,7 @@
   {
     "title": "Heineken Star Serve",
     "type": "interactive",
+    "niche": "food",
     "url": "https://heinekenstarserve.reactiveart.com/",
     "description": {
         "en": "<p><strong>Heineken Star Serve</strong> is a <strong>bilingual kiosk</strong> where customers rate the perfect-serve ritual of each restaurant's Beer Masters. Built with <strong>React</strong>, <strong>TypeScript</strong> and <strong>styled-components</strong>, with a <strong>FastAPI</strong> backend on <strong>AWS Lambda</strong> and <strong>PostgreSQL</strong> (Aurora DSQL in production). I learned to design for people who arrive with no instructions and only a few seconds to spare, and to build a serverless backend that stays lean in both cost and maintenance.</p>",
@@ -171,6 +184,7 @@
   {
     "title": "Cerveza Cristal",
     "type": "landing",
+    "niche": "food",
     "url": "https://cervezacristal-reactiveart.netlify.app/",
     "description": {
         "en": "<p><strong>Cerveza Cristal Extra Fina</strong> is a <strong>brand landing page</strong> that tells the beer's story: its four natural ingredients and its highland origin, with video and immersive full-screen sections. Built with <strong>Next.js</strong> and <strong>styled-components</strong>. It taught me to work hand in hand with a brand's creative vision and to keep a video-heavy site fast, because an immersive experience is only worth it if it loads.</p>",
@@ -184,6 +198,7 @@
   {
     "title": "Painter",
     "type": "interactive",
+    "niche": "entertainment",
     "url": "https://painter.juandlc.site/",
     "description": {
         "en": "<p><strong>Painter</strong> is an <strong>interactive photobooth</strong>: you reveal your portrait by painting in the air with your hand in front of the camera. Hand tracking runs in the browser with <strong>MediaPipe</strong> and drives a virtual paint roller over a canvas mask, built with <strong>Next.js</strong>, <strong>zustand</strong> and <strong>motion</strong>. Getting computer vision to run smoothly in real time pushed me to optimise in depth: moving the tracking to a <strong>Web Worker</strong> so it never blocks the interface and tuning it to perform well on mobile.</p>",
@@ -197,6 +212,7 @@
   {
     "title": "Hornos Colombia",
     "type": "landing",
+    "niche": "food",
     "url": "",
     "description": {
         "en": "<p><strong>Hornos Profesionales Italia</strong> is the <strong>landing page</strong> of an Italian pizza oven business that also teaches artisan pizza and Italian cooking courses and consults for restaurants. Built with <strong>HTML</strong>, <strong>CSS</strong> and vanilla <strong>JavaScript</strong>, with a photo gallery, scroll animations and contact straight to WhatsApp. It taught me to understand a small business first: what its customers need is to see the ovens and talk to someone in one tap, and the fastest solution is often the simplest one.</p>",
@@ -210,6 +226,7 @@
   {
     "title": "Rango Legal",
     "type": "landing",
+    "niche": "legal",
     "url": "",
     "description": {
         "en": "<p><strong>Rango Legal</strong> is the <strong>landing page</strong> of a law firm specialised in business insolvency, financial, corporate M&amp;A and tax law, presenting its practice areas, the lead attorney's profile and academic publications, and a consultation booking section. Built with <strong>HTML</strong>, <strong>Tailwind CSS</strong> and <strong>JavaScript</strong>. Here I learned that in professional services, design is about building <strong>trust</strong>: a sober tone, clear information and a straight path to contact.</p>",
@@ -223,6 +240,7 @@
   {
     "title": "Pixel Adventure",
     "type": "game",
+    "niche": "entertainment",
     "url": "https://lunac96.itch.io/pixel-adventure",
     "description": {
         "en": "<p><strong>Pixel Adventure</strong> is a 2D <strong>platformer</strong> made in <strong>Unity</strong> and <strong>C#</strong>, published on itch.io: five levels of fruit, traps and races against the clock, with three difficulty levels, skins, checkpoints, a minimap, rebindable controls and <strong>online co-op</strong> with Netcode for GameObjects. Taking it from idea to a published game, across more than 200 commits, taught me the hardest part of any project: finishing it. Adding multiplayer taught me to keep several players in sync without breaking the experience.</p>",
@@ -236,6 +254,7 @@
   {
     "title": "Kings and Pigs",
     "type": "game",
+    "niche": "entertainment",
     "url": "",
     "description": {
         "en": "<p><strong>Kings and Pigs</strong> is a 2D <strong>platformer</strong> in development, made in <strong>Unity</strong> and <strong>C#</strong>: a human king fights his way through a castle taken over by pigs. It already has enemies, collectible diamonds, flag checkpoints that persist across retries and animated doors that move the player between scenes. I'm using it to practise clean game architecture: separate systems for state, respawns and scene transitions that grow without getting tangled.</p>",
@@ -249,6 +268,7 @@
   {
     "title": "Reel Studio",
     "type": "web_app",
+    "niche": "media",
     "url": "https://github.com/juanluna96/ReelStudio_App",
     "description": {
         "en": "<p><strong>Reel Studio</strong> is a desktop app for producing narrated short-form reels where <strong>every video has its own Claude Code agent</strong>. You ask for a video in plain language and the agent researches, writes the script, animates it in code with <strong>Remotion</strong>, narrates it with <strong>ElevenLabs</strong> and renders new versions from your comments on the timeline. Built with <strong>Electron</strong>, <strong>React</strong> and <strong>Node.js</strong>, it taught me to design products around an agent: giving it context about where you are in the app, controlling how much it can do without asking, and making each step it takes visible.</p>",
@@ -262,6 +282,7 @@
   {
     "title": "Kova",
     "type": "web_app",
+    "niche": "productivity",
     "url": "",
     "description": {
         "en": "<p><strong>Kova</strong> is the PWA I use to run my freelance work: clients, projects, tasks, time tracking, quotes and invoices, with an <strong>AI agent built on the Claude API</strong> that remembers how I work. The agent quotes from my real hours, creates and updates records through <strong>tool use</strong>, and can redesign the home dashboard by adding, editing or removing sections and charts. Built with <strong>Next.js</strong>, <strong>FastAPI</strong> and <strong>PostgreSQL</strong>, it also publishes finished projects straight to this portfolio.</p>",
@@ -275,6 +296,7 @@
   {
     "title": "NuvoDB",
     "type": "web_app",
+    "niche": "productivity",
     "url": "https://nuvodb.netlify.app/",
     "description": {
         "en": "<p><strong>NuvoDB</strong> is a desktop database client with a <strong>built-in AI assistant</strong>: you ask in plain text and it writes the SQL, runs it, draws charts and exports reports. It works with several providers (<strong>OpenAI</strong>, <strong>Gemini</strong> and Groq) behind a small <strong>FastAPI</strong> service on AWS Lambda, and the app itself is <strong>Electron</strong> with <strong>Next.js</strong> talking to <strong>PostgreSQL</strong>. The challenge was making AI useful on real data without putting it at risk: the connection and your rows stay on your machine.</p>",

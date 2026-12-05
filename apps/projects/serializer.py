@@ -18,7 +18,7 @@ class ProjectSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Project
-        fields = ['id', 'title', 'url', 'project_type', 'language', 'images', 'categories', 'company', 'descriptions']
+        fields = ['id', 'title', 'url', 'project_type', 'niche', 'language', 'images', 'categories', 'company', 'descriptions']
         
     def get_images(self, obj):
         request = self.context.get('request')

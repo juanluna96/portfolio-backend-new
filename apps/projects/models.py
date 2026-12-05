@@ -22,9 +22,25 @@ class Project(models.Model):
         GAME = 'game', 'Game'
         INTERACTIVE = 'interactive', 'Interactive experience'
 
+    # Sector del cliente o del producto, para que un visitante encuentre trabajos de su rubro
+    class Niche(models.TextChoices):
+        FOOD = 'food', 'Food & beverage'
+        RETAIL = 'retail', 'Retail & fashion'
+        HEALTH = 'health', 'Health'
+        EDUCATION = 'education', 'Education'
+        FINANCE = 'finance', 'Finance'
+        LEGAL = 'legal', 'Legal'
+        REAL_ESTATE = 'real_estate', 'Real estate'
+        BUSINESS = 'business', 'Business services'
+        MEDIA = 'media', 'Media & content'
+        PRODUCTIVITY = 'productivity', 'Productivity & tools'
+        ENTERTAINMENT = 'entertainment', 'Games & entertainment'
+
     title: str = models.CharField(max_length=100)
     project_type: str = models.CharField(max_length=20, choices=ProjectType.choices, default=ProjectType.WEB_APP)
     url:  str = models.URLField(blank=True)
+    # Vacío = sin clasificar (p. ej. los que llegan de Kova)
+    niche: str = models.CharField(max_length=20, choices=Niche.choices, blank=True, default='', db_index=True)
     description: str = models.TextField()
     # Company is a field that connects to company information
     company = models.ForeignKey(Company, on_delete=models.CASCADE)
