@@ -245,5 +245,44 @@
     "categories": ["Unity"],
     "languages": ["en", "es"],
     "images": ["KingsAndPigs.jpg"]
+  },
+  {
+    "title": "Reel Studio",
+    "type": "web_app",
+    "url": "https://github.com/juanluna96/ReelStudio_App",
+    "description": {
+        "en": "<p><strong>Reel Studio</strong> is a desktop app for producing narrated short-form reels where <strong>every video has its own Claude Code agent</strong>. You ask for a video in plain language and the agent researches, writes the script, animates it in code with <strong>Remotion</strong>, narrates it with <strong>ElevenLabs</strong> and renders new versions from your comments on the timeline. Built with <strong>Electron</strong>, <strong>React</strong> and <strong>Node.js</strong>, it taught me to design products around an agent: giving it context about where you are in the app, controlling how much it can do without asking, and making each step it takes visible.</p>",
+        "es": "<p><strong>Reel Studio</strong> es una app de escritorio para producir reels narrados en la que <strong>cada video tiene su propio agente de Claude Code</strong>. Pides un video en lenguaje natural y el agente investiga, escribe el guion, lo anima en código con <strong>Remotion</strong>, lo narra con <strong>ElevenLabs</strong> y renderiza nuevas versiones a partir de tus comentarios en la línea de tiempo. Hecha con <strong>Electron</strong>, <strong>React</strong> y <strong>Node.js</strong>, me enseñó a diseñar productos alrededor de un agente: darle contexto de dónde estás en la app, controlar cuánto puede hacer sin preguntar y hacer visible cada paso que da.</p>"
+    },
+    "company": "Personal",
+    "categories": ["Claude", "React", "Node.js"],
+    "languages": ["en", "es"],
+    "images": ["ReelStudio.jpg", "ReelStudio_1.jpg"]
+  },
+  {
+    "title": "Kova",
+    "type": "web_app",
+    "url": "",
+    "description": {
+        "en": "<p><strong>Kova</strong> is the PWA I use to run my freelance work: clients, projects, tasks, time tracking, quotes and invoices, with an <strong>AI agent built on the Claude API</strong> that remembers how I work. The agent quotes from my real hours, creates and updates records through <strong>tool use</strong>, and can redesign the home dashboard by adding, editing or removing sections and charts. Built with <strong>Next.js</strong>, <strong>FastAPI</strong> and <strong>PostgreSQL</strong>, it also publishes finished projects straight to this portfolio.</p>",
+        "es": "<p><strong>Kova</strong> es la PWA con la que llevo mi trabajo freelance: clientes, proyectos, tareas, horas, cotizaciones y facturas, con un <strong>agente de IA sobre la API de Claude</strong> que recuerda cómo trabajo. El agente cotiza a partir de mis horas reales, crea y actualiza registros mediante <strong>tool use</strong> y puede rediseñar el panel de inicio agregando, editando o quitando secciones y gráficas. Hecha con <strong>Next.js</strong>, <strong>FastAPI</strong> y <strong>PostgreSQL</strong>, además publica los proyectos terminados directamente en este portafolio.</p>"
+    },
+    "company": "Personal",
+    "categories": ["Claude", "Next.js", "React", "Python", "PostgreSQL"],
+    "languages": ["en", "es"],
+    "images": ["Kova.jpg", "Kova_1.jpg", "Kova_2.jpg", "Kova_3.jpg", "Kova_4.jpg"]
+  },
+  {
+    "title": "NuvoDB",
+    "type": "web_app",
+    "url": "https://nuvodb.netlify.app/",
+    "description": {
+        "en": "<p><strong>NuvoDB</strong> is a desktop database client with a <strong>built-in AI assistant</strong>: you ask in plain text and it writes the SQL, runs it, draws charts and exports reports. It works with several providers (<strong>OpenAI</strong>, <strong>Gemini</strong> and Groq) behind a small <strong>FastAPI</strong> service on AWS Lambda, and the app itself is <strong>Electron</strong> with <strong>Next.js</strong> talking to <strong>PostgreSQL</strong>. The challenge was making AI useful on real data without putting it at risk: the connection and your rows stay on your machine.</p>",
+        "es": "<p><strong>NuvoDB</strong> es un cliente de bases de datos de escritorio con un <strong>asistente de IA integrado</strong>: preguntas en lenguaje natural y escribe el SQL, lo ejecuta, arma gráficas y exporta reportes. Funciona con varios proveedores (<strong>OpenAI</strong>, <strong>Gemini</strong> y Groq) detrás de un pequeño servicio en <strong>FastAPI</strong> sobre AWS Lambda, y la app es <strong>Electron</strong> con <strong>Next.js</strong> conectada a <strong>PostgreSQL</strong>. El reto fue que la IA sirviera sobre datos reales sin ponerlos en riesgo: la conexión y tus filas se quedan en tu equipo.</p>"
+    },
+    "company": "Personal",
+    "categories": ["OpenAI", "Gemini", "Next.js", "React", "Python", "PostgreSQL"],
+    "languages": ["en", "es"],
+    "images": ["NuvoDB.jpg", "NuvoDB_1.jpg", "NuvoDB_2.jpg", "NuvoDB_3.jpg"]
   }
 ]

@@ -271,5 +271,31 @@
             "en": ["LLM Chains", "Agents", "Vector Stores", "RAG Pipelines", "Memory Management"],
             "es": ["Cadenas LLM", "Agentes", "Almacenes vectoriales", "Pipelines RAG", "Gestión de memoria"]
         }
+    },
+    {
+        "name": "Claude",
+        "color_text": "#D97757",
+        "color_bg": "#FFFFFF",
+        "logo": "SiClaude",
+        "area": "AI",
+        "image": "claude.png",
+        "imageBig": "claude_big.png",
+        "descriptions": {
+            "en": ["Claude API", "Tool use", "Agents", "Claude Code", "Prompt caching"],
+            "es": ["API de Claude", "Uso de herramientas", "Agentes", "Claude Code", "Caché de prompts"]
+        }
+    },
+    {
+        "name": "Gemini",
+        "color_text": "#8E75B2",
+        "color_bg": "#FFFFFF",
+        "logo": "SiGooglegemini",
+        "area": "AI",
+        "image": "gemini.png",
+        "imageBig": "gemini_big.png",
+        "descriptions": {
+            "en": ["Gemini API", "Structured output", "Text to SQL"],
+            "es": ["API de Gemini", "Salida estructurada", "Texto a SQL"]
+        }
     }
 ]
