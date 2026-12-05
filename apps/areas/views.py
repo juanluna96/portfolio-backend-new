@@ -4,7 +4,7 @@ from .models import Area
 from .serializers import AreaSerializer
 from rest_framework import status
 from django.db.models import Count, Prefetch
-from apps.categories.models import Category
+from apps.categories.models import Category, CategoryDescription
 from apps.projects.models import Project
 
 
@@ -15,7 +15,7 @@ class AreaWithCategoriesProjectsView(APIView):
         projects_qs = (
             Project.objects.order_by('title')
             .select_related('company')
-            .prefetch_related('language', 'images', 'descriptions')
+            .prefetch_related('language', 'images', 'categories', 'descriptions__language')
         )
         # Only categories that have at least one project, ordered by project count desc
         categories_qs = (
@@ -23,7 +23,10 @@ class AreaWithCategoriesProjectsView(APIView):
             .distinct()
             .annotate(project_count=Count('projects'))
             .order_by('-project_count', 'name')
-            .prefetch_related(Prefetch('projects', queryset=projects_qs))
+            .prefetch_related(
+                Prefetch('projects', queryset=projects_qs),
+                Prefetch('descriptions', queryset=CategoryDescription.objects.select_related('language')),
+            )
         )
         # Only areas that have at least one category with projects
         areas = (

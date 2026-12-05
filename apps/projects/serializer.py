@@ -25,7 +25,8 @@ class ProjectSerializer(serializers.ModelSerializer):
         if request:
             seen = set()
             result = []
-            for image in obj.images.all():
+            # Sin orden la portada cambiaba entre consultas: «Kova» va antes que «Kova_1»
+            for image in sorted(obj.images.all(), key=lambda image: image.name):
                 url = request.build_absolute_uri(image.image.url)
                 if url not in seen:
                     seen.add(url)
@@ -49,7 +50,8 @@ class ProjectSerializer(serializers.ModelSerializer):
         request = self.context.get('request')
         seen = set()
         result = []
-        for category in obj.categories.all().order_by('name'):
+        # sorted() en Python reutiliza el prefetch; order_by() haría una consulta por proyecto
+        for category in sorted(obj.categories.all(), key=lambda category: category.name):
             if category.id not in seen:
                 seen.add(category.id)
                 result.append({
